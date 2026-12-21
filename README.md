@@ -49,6 +49,8 @@ https://yahoo-relay.waeldev.workers.dev/?q=https%3A%2F%2Fquery1.finance.yahoo.co
    - اسم الـ Worker في `wrangler.toml` هو `yahoo-relay` (نفس اسم الـ Worker الحالي → نفس الرابط من غير أي تغيير في التطبيق).
 5. اضغط Connect. من الآن أي `push` على `main` هيتنشر تلقائيًا على Cloudflare.
 
+> حالة الربط: **متفعّل** — Production branch: `main`، Deploy command: `npx wrangler deploy`، Root directory: `/`. أي push جديد على `main` بينشر تلقائيًا على `yahoo-relay.waeldev.workers.dev`.
+
 ## تشغيل محلي
 
 ```bash
